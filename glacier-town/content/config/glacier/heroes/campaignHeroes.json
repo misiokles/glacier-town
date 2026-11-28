@@ -18,10 +18,7 @@
 		"specialty" : {
 			"base" : {
 				"limiters" : [
-					{
-						"parameters" : [ "gcrarcher1", true ],
-						"type" : "CREATURE_TYPE_LIMITER"
-					}
+					{"type": "CREATURE_TYPE_LIMITER", "creature": "gcrarcher1", "includeUpgrades": true}
 				]
 			},
 			"bonuses" : {

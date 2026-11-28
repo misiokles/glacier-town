@@ -15,7 +15,7 @@
 						"ore" : 5,
 						"gold" : 2000
 					},
-					"id" : 0
+					
 				},
 				"mageGuild2" :
 				{
@@ -31,7 +31,7 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
+					
 					"upgrades" : "mageGuild1"
 				},
 				"mageGuild3" :
@@ -48,7 +48,7 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
+					
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" : 
@@ -65,7 +65,7 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
+					
 					"upgrades" : "mageGuild3"
 				},
 				"tavern" :
@@ -77,7 +77,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 5
+					
 				},
 				"fort" :
 				{
@@ -89,7 +89,7 @@
 						"ore" : 20,
 						"gold" : 5000
 					},
-					"id" : 7
+					
 				},
 				"citadel" :
 				{
@@ -100,7 +100,7 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
+					
 					"upgrades" : "fort"
 				},
 				"castle" :
@@ -113,14 +113,14 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 9,
+					
 					"upgrades" : "citadel"
 				},
 				"villageHall" :
 				{
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					"id" : 10,
+					
 					"mode" : "auto"
 				},
 				"townHall" :
@@ -131,7 +131,7 @@
 					{
 						"gold" : 2500
 					},
-					"id" : 11,
+					
 					"requires" : [ "tavern" ],
 					"upgrades" : "villageHall"
 				},
@@ -144,7 +144,7 @@
 						"gold" : 5000
 					},
 					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
-					"id" : 12,
+					
 					"upgrades" : "townHall"
 				},
 				"capitol" :
@@ -155,7 +155,7 @@
 					{
 						"gold" : 10000
 					},
-					"id" : 13,
+					
 					"requires" : [ "castle" ],
 					"upgrades" : "cityHall"
 				},
@@ -168,14 +168,14 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 14
+					
 				},
 				"ship" :
 				{
 					"name" : "船只",
 					"description" : "船员们正在等待起航。",
 
-					"id" : 20
+					
 				},
 				"shipyard" :
 				{
@@ -187,7 +187,7 @@
 						"gold" : 2000
 					},
 					"requires" : [ "marketplace" ],					
-					"id" : 6
+					
 				},				
 				"resourceSilo" :
 				{
@@ -200,7 +200,7 @@
 					},
 					"produce": { "crystal": 1 },
 					"requires" : [ "marketplace" ],
-					"id" : 15
+					
 				},
 				"blacksmith" :
 				{
@@ -212,7 +212,7 @@
 						"gold" : 1000
 					},
 					"warMachine" : "ballista",
-					"id" : 16
+					
 				},
 				"special1" :
 				{
@@ -222,7 +222,7 @@
 						"gold" : 1000
 					},
 					"requires" : [ "resourceSilo" ],
-					"id" : 17
+					
 				},
 				"horde1" :
 				{
@@ -235,7 +235,7 @@
 						"wood" : 5,
 						"gold" : 2000
 					},
-					"id" : 18			
+					
 				},
 				"horde1Upg" :
 				{
@@ -244,7 +244,7 @@
 					"requires" : [ "horde1" ],
 					"upgrades" : "dwellingUpLvl4",
 					"mode" : "auto",
-					"id" : 19			
+					
 				},
 				"special2" :
 				{
@@ -255,13 +255,13 @@
 						"gold" : 1000
 					},
 					"requires" : [ "mageGuild1" ],
-					"id" : 21
+					
 				},
 				"grail" :
 				{
 					"description" : "寒冰之心使每周的生物产量提高50%，每天为你的王国额外提供5000个金币。",
 					"name" : "寒冰之心",
-					"id" : 26,
+					
 					"mode" : "grail",
 					"produce": { "gold": 5000 }
 				},
@@ -275,7 +275,7 @@
 						"wood" : 5
 					},
 					"requires" : [ "fort" ],
-					"id" : 30
+					
 				},
 				"dwellingLvl2" :
 				{
@@ -286,7 +286,7 @@
 						"ore" : 10
 					},
 					"requires" : [ "dwellingLvl1" ],
-					"id" : 31
+					
 				},
 				"dwellingLvl3" :
 				{
@@ -300,7 +300,7 @@
 						"gems" : 5
 					},
 					"requires" : [ "dwellingLvl2" ],
-					"id" : 32
+					
 				},
 				"dwellingLvl4" :
 				{
@@ -316,7 +316,7 @@
 						"sulfur" : 3
 						},
 					"requires" : [ "marketplace" ],
-					"id" : 33
+					
 				},
 				"dwellingLvl5" :
 				{
@@ -329,7 +329,7 @@
 						"mercury" : 5
 					},
 					"requires" : [ "dwellingLvl4" ],
-					"id" : 34
+					
 				},
 				"dwellingLvl6" :
 				{
@@ -343,7 +343,7 @@
 						"gems" : 5
 					},
 					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "mageGuild1" ] ],
-					"id" : 35
+					
 				},
 				"dwellingLvl7" :
 				{
@@ -359,7 +359,7 @@
 						"gems" : 10
 					},
 					"requires" : [ "allOf", [ "dwellingLvl3" ], [ "mageGuild1" ] ],
-					"id" : 36
+					
 				},
 				"dwellingUpLvl1" :
 				{
@@ -370,7 +370,7 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"id" : 37,
+					
 					"upgrades" : "dwellingLvl1"
 				},
 				"dwellingUpLvl2" :
@@ -382,7 +382,7 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"id" : 38,
+					
 					"upgrades" : "dwellingLvl2"
 				},
 				"dwellingUpLvl3" :
@@ -394,7 +394,7 @@
 						"ore" : 10,
 						"wood" : 5
 					},
-					"id" : 39,
+					
 					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl2"] ],		
 					"upgrades" : "dwellingLvl3"
 				},
@@ -409,7 +409,7 @@
 						"gold" : 1500,
 						"crystal" : 5
 					},
-					"id" : 40,
+					
 					"upgrades" : "dwellingLvl4"
 				},
 				"dwellingUpLvl5" :
@@ -422,7 +422,7 @@
 						"gold" : 2000,
 						"crystal" : 10
 					},
-					"id" : 41,
+					
 					//"requires" : [ "mageGuild1" ],
 					"upgrades" : "dwellingLvl5"
 				},
@@ -439,7 +439,7 @@
 						"crystal" : 6,
 						"gems" : 6
 					},
-					"id" : 42,
+					
 					"upgrades" : "dwellingLvl6"
 				},
 				"dwellingUpLvl7" :
@@ -452,7 +452,7 @@
 						"wood" : 10,
 						"sulfur" : 30
 					},
-					"id" : 43,
+					
 					"upgrades" : "dwellingLvl7"
 				}
 			}

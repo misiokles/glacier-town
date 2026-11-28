@@ -3,7 +3,7 @@
 	"description" : "Glacier Town",
 	"author" : "",
 	"contact" : "",
-	"version" : "0.85",
+	"version" : "0.86",
 	"modType" : "Town",
 	"language": "chinese",
 	"chinese" : {
@@ -12,6 +12,10 @@
 	},
 	"changelog" :
     {
+		"0.86" : [
+			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
+			"Updated creature limiters to named creature and includeUpgrades fields."
+		],
 		"0.8"   : [ "beta" ]
     },
 	"factions" :
