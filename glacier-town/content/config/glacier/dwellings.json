@@ -3,78 +3,133 @@
 		"types" : {
 			"gcrMarauderBarracks" : {
 				"name" : "掠夺者营地",
-				"creatures" : [[ "gcrzerk1" ]],
+				"creatures" : [
+					[
+						"gcrzerk1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-1.def",
-						"mask" : [ "VVV", "VVV", "BAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"gcricehunterlodge" : {
 				"name" : "猎手小屋",
-				"creatures" : [[ "gcrarcher1" ]],
+				"creatures" : [
+					[
+						"gcrarcher1"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-3.def",
-						"mask" : [ "VVV", "BAB" ]
+						"mask" : [
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"gcrsylphhovel" : {
 				"name" : "风精灵居所",
-				"creatures" : [[ "gcrsylph1" ]],
+				"creatures" : [
+					[
+						"gcrsylph1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-2.def",
-						"mask" : [ "VVV", "VVV", "BAB" ]
-
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"gcrSnowyowlnest" : {
 				"name" : "雪鸮巢穴",
-				"creatures" : [[ "gcrowl1" ]],
+				"creatures" : [
+					[
+						"gcrowl1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-4.def",
-						"mask" : [ "VVVV", "VVVV", "VVBB", "VBAB" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVBB",
+							"VBAB"
+						]
 					}
 				}
 			},
 			"gcryeticave" : {
 				"name" : "雪猿洞穴",
-				"creatures" : [[ "gcryeti1" ]],
+				"creatures" : [
+					[
+						"gcryeti1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-5.def",
-						"mask" : [ "VVV", "VBB", "BAB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BAB"
+						]
 					}
 				}
 			},
 			"gcrcelestialportal" : {
 				"name" : "潮汐之门",
-				"creatures" : [[ "gcrcelest1" ]],
+				"creatures" : [
+					[
+						"gcrcelest1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-6.def",
-						"mask" : [ "VVV", "BBV", "ABV" ]
+						"mask" : [
+							"VVV",
+							"BBV",
+							"ABV"
+						]
 					}
 				}
 			},
 			"gcrshrineofice" : {
 				"name" : "寒冰祭坛",
-				"creatures" : [[ "gcricedem1" ]],
+				"creatures" : [
+					[
+						"gcricedem1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "glacier/adventure-map/dwelling-7.def",
-						"mask" : [ "VVVV", "VVVV", "VVAB" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVAB"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

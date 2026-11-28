@@ -1,28 +1,23 @@
 {
-	"gcrcelestia" :
-	{
+	"gcrcelestia" : {
 		"class" : "gcramarokf",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "塞拉斯蒂娅",
 			"biography" : "只有塞拉斯蒂娅知道为什么自己不会变老。这个秘密是，在她只是个孩子的身体里，跳动着古代冰狼战士遗留下的魔法心脏。不可思议的塞拉斯蒂娅长大后环游世界，以寻找更多被凡人遗忘的秘密。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在抵抗力上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：抵抗力",
 				"name" : "抵抗力"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "glacier/heroes/celestia/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/celestia/spec-large.png",
 			"large" : "glacier/heroes/celestia/portrait-large.png",
 			"small" : "glacier/heroes/celestia/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -50,7 +45,7 @@
 				"skill" : "resistance"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"resistance" : {

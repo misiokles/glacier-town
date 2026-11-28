@@ -1,98 +1,143 @@
 {
-	"gcrzerk2":
-	{
-		"name" :
-		{
+	"gcrzerk2" : {
+		"name" : {
 			"plural" : "掠夺者",
 			"singular" : "掠夺者"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 30,
-			 "min" : 20
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
 		},
 		"faction" : "glacier",
 		"aiValue" : 103,
 		"attack" : 5,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 80
 		},
-		"damage" :
-		{
-			 "max" : 3,
-			 "min" : 1
+		"damage" : {
+			"max" : 3,
+			"min" : 1
 		},
 		"defense" : 5,
 		"fightValue" : 114,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "glacier/battle/zerk2.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "glacier/map/zerk2mini.def",
 			"iconSmall" : "glacier/iconsSmall/zerk2s.bmp",
 			"iconLarge" : "glacier/iconsBig/zerk2l.bmp",
 			"timeBetweenFidgets" : 1
 		},
-	
+
 		"growth" : 12,
 		"hitPoints" : 8,
 		"horde" : 10,
 		"level" : 1,
-		"sound" :
-		{
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+		"sound" : {
+			"attack" : "PIKEATTK.wav",
+			"defend" : "PIKEDFND.wav",
+			"killed" : "PIKEKILL.wav",
+			"move" : "PIKEMOVE.wav",
+			"wince" : "PIKEWNCE.wav"
 		},
 		"speed" : 6,
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 1, 1, 1, 1, 2, 2, 2, 2, 3 ]
-			},	
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.defence",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 1, 1, 2, 2, 2, 2, 3, 3 ]
-			},	
+				"values" : [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin", //min
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax", //max
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 1, 2, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
-
 	}
 }

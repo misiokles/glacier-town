@@ -1,113 +1,153 @@
 {
-	"gcrcelest1":
-	{
-		"name" :
-		{
+	"gcrcelest1" : {
+		"name" : {
 			"plural" : "潮汐之灵",
 			"singular" : "潮汐之灵"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 12,
-			 "min" : 5
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
 		},
 		"faction" : "glacier",
 		"aiValue" : 1963,
 		"attack" : 15,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 950
-			
 		},
-		"damage" :
-		{
-			 "max" : 22,
-			 "min" : 15
+		"damage" : {
+			"max" : 22,
+			"min" : 15
 		},
 		"defense" : 13,
 		"fightValue" : 1704,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "glacier/battle/celest1.DEF",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "glacier/map/celest1mini.def",
 			"iconSmall" : "glacier/iconsSmall/celest1s.bmp",
 			"iconLarge" : "glacier/iconsBig/celest1l.bmp",
-			"timeBetweenFidgets" : 1,
+			"timeBetweenFidgets" : 1
 		},
 		"growth" : 2,
 		"hitPoints" : 85,
 		"level" : 6,
-	    "doubleWide" : true,			
-		"upgrades":
-		[
+		"doubleWide" : true,
+		"upgrades" : [
 			"gcrcelest2"
 		],
-		"sound" :
-		{
-			"attack": "glacier/celestatk.wav",
+		"sound" : {
+			"attack" : "glacier/celestatk.wav",
 			"defend" : "glacier/celestblk.wav",
 			"killed" : "glacier/celestdie.wav",
-			"move": "glacier/celestwlk.wav",
-			"wince": "glacier/celestblk.wav"     
+			"move" : "glacier/celestwlk.wav",
+			"wince" : "glacier/celestblk.wav"
 		},
 		"speed" : 9,
-		"abilities" :
-		{
-			"threeHeads" : 
-			{
+		"abilities" : {
+			"threeHeads" : {
 				"type" : "THREE_HEADED_ATTACK"
 			},
-			"canFly" : 
-			{
-			    "type" : "FLYING"
+			"canFly" : {
+				"type" : "FLYING"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
-	
 	}
 }

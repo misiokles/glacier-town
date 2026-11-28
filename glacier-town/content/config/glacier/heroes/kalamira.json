@@ -1,28 +1,23 @@
 {
-	"gcrkalamira" :
-	{
+	"gcrkalamira" : {
 		"class" : "gcramarok",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "卡拉米拉",
 			"biography" : "灾厄之卡拉米拉，这是冰狼战士训练时同龄人给她起的名字。她总是在争端中恶毒的伤害自己，她喜欢用头槌撞扁对手的鼻子。多亏了一位导师的突发奇想，给她戴上了精美的青铜头盔，她得以在近战中发挥出毁灭性的作用。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "技能加成：进攻术",
 				"name" : "进攻术",
 				"description" : "在进攻术上每级得到5%的额外奖励。"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "glacier/heroes/kalamira/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/kalamira/spec-large.png",
 			"large" : "glacier/heroes/kalamira/portrait-large.png",
 			"small" : "glacier/heroes/kalamira/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -40,8 +35,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -51,7 +45,7 @@
 				"skill" : "offence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"offence" : {
@@ -63,6 +57,6 @@
 					"targetSourceType" : "SECONDARY_SKILL"
 				}
 			}
-		}	
+		}
 	}
 }

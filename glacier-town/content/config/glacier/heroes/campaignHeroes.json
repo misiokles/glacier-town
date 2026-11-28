@@ -1,24 +1,30 @@
 {
-// "special" heroes for new towns
-	"core:gelu":
-	{
+	// "special" heroes for new towns
+	"core:gelu" : {
 		"specialty" : {
 			"base" : {
 				"addInfo" : "creature.sharpshooter",
 				"type" : "SPECIAL_UPGRADE"
 			},
 			"bonuses" : {
-				"gcrarcher12sharpshooter" : { "subtype" : "creature.gcrarcher1" },
-				"gcrarcher22sharpshooter" : { "subtype" : "creature.gcrarcher2" },
+				"gcrarcher12sharpshooter" : {
+					"subtype" : "creature.gcrarcher1"
+				},
+				"gcrarcher22sharpshooter" : {
+					"subtype" : "creature.gcrarcher2"
+				}
 			}
-		},
+		}
 	},
-	"core:ivor":
-	{
+	"core:ivor" : {
 		"specialty" : {
 			"base" : {
 				"limiters" : [
-					{"type": "CREATURE_TYPE_LIMITER", "creature": "gcrarcher1", "includeUpgrades": true}
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "gcrarcher1",
+						"includeUpgrades" : true
+					}
 				]
 			},
 			"bonuses" : {
@@ -27,6 +33,6 @@
 					"val" : 1
 				}
 			}
-		},
+		}
 	}
 }

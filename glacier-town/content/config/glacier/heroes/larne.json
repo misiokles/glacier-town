@@ -1,36 +1,28 @@
 {
-	"gcrlarne" :
-	{
+	"gcrlarne" : {
 		"class" : "gcricedemf",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "兰妮",
 			"biography" : "作为低阶冰魔的一员，兰妮从来都不是一个让出身决定命运的人。她在一场极其惨烈的战斗中展示了实力后，周围的人立即改变了对她的看法。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "魔法增强：寒冰魔环",
 				"name" : "寒冰魔环",
 				"description" : "使用寒冰魔环魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "glacier/heroes/larne/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/larne/spec-large.png",
 			"large" : "glacier/heroes/larne/portrait-large.png",
 			"small" : "glacier/heroes/larne/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"frostRing"
 		],
 
-
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrarcher1",
 				"max" : 10,
@@ -45,11 +37,10 @@
 				"creature" : "gcrarcher1",
 				"max" : 10,
 				"min" : 5
-			},
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -59,7 +50,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"frostRing" : {

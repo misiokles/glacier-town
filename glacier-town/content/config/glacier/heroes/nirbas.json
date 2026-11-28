@@ -1,32 +1,26 @@
 {
-	"gcrnirbas" : 
-	{
+	"gcrnirbas" : {
 		"class" : "gcricedem",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "尼尔巴斯",
 			"biography" : "尼尔巴斯的故事是一个传奇。有一天，他通过一个传送门出现，没有对任何人说一句话。从那时起，他为冰川王国赢得了许多战斗，但他一直也没有说过一句话。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "生物强化：潮汐之灵",
 				"name" : "潮汐之灵",
 				"description" : "达到6级以后提高潮汐之灵或潮汐领主的攻击力与防御力。"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "glacier/heroes/nirbas/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/nirbas/spec-large.png",
 			"large" : "glacier/heroes/nirbas/portrait-large.png",
 			"small" : "glacier/heroes/nirbas/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"lightningBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -43,8 +37,7 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -54,12 +47,9 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "gcrcelest1"
 		}
 	}
 }
-
-
-

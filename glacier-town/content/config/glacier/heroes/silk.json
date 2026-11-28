@@ -1,34 +1,28 @@
 {
-	"gcrsilk" :
-	{
+	"gcrsilk" : {
 		"class" : "gcricedemf",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "休克",
 			"biography" : "众所周知，休克可以麻痹她的敌人，在吞噬他们的精华之前将他们的膝盖变成果冻。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "魔法增强：虚弱无力",
 				"description" : "使用虚弱无力魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"name" : "虚弱无力"
 			}
-		},		
-		"images" :
-		{
+		},
+		"images" : {
 			"specialtySmall" : "glacier/heroes/silk/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/silk/spec-large.png",
 			"large" : "glacier/heroes/silk/portrait-large.png",
 			"small" : "glacier/heroes/silk/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
-		       "weakness"
+		"spellbook" : [
+			"weakness"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -46,14 +40,13 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
@@ -65,4 +58,3 @@
 		}
 	}
 }
-

@@ -1,32 +1,26 @@
 {
-	"gcrquelldor" :
-	{
+	"gcrquelldor" : {
 		"class" : "gcricedem",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "奎多",
 			"biography" : "奎多生来就是一个高阶冰魔，他看不起那些通过扭曲魔法来将自己所谓提升到神圣血统的族人。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "开始时就懂得高级水系魔法，每级水系魔法增加5%伤害。",
 				"tooltip" : "技能加成：水系魔法",
 				"name" : "水系魔法"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "glacier/heroes/quelldor/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/quelldor/spec-large.png",
 			"large" : "glacier/heroes/quelldor/portrait-large.png",
 			"small" : "glacier/heroes/quelldor/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"bless"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -44,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[	
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,13 +51,13 @@
 		"specialty" : {
 			"bonuses" : {
 				"waterMagic" : {
-					"type": "SPELL_DAMAGE",
-					"subtype": "water",
+					"type" : "SPELL_DAMAGE",
+					"subtype" : "water",
 					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 5,
 					"valueType" : "BASE_NUMBER"
 				}
 			}
-		}	
+		}
 	}
 }

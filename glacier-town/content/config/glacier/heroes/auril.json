@@ -1,29 +1,23 @@
 {
-	"gcrauril" :
-	{
+	"gcrauril" : {
 		"class" : "gcramarok",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "奥蕾儿",
 			"biography" : "当奥蕾儿还是个孩子的时候，她和家人在捕鱼季节遇到了船难，在几乎荒芜的冰川上撞沉，导致她父母双亡。她被迫用渔船上的工具与冰川中的生物搏斗求生，她因此变得非常野蛮。当一艘路过的冰狼战士运输船发现这个女孩正在用锋利的木棍猎捕海狮时，他们立即意识到这是一名合格的战士。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "生物强化：狂战士",
 				"name" : "狂战士",
 				"description" : "达到1级以后提高狂战士或掠夺者的攻击力与防御力。"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "glacier/heroes/auril/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/auril/spec-large.png",
 			"large" : "glacier/heroes/auril/portrait-large.png",
 			"small" : "glacier/heroes/auril/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -40,9 +34,8 @@
 				"min" : 15
 			}
 		],
-		
-		"skills" :
-		[
+
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -52,9 +45,9 @@
 				"skill" : "leadership"
 			}
 		],
-		
+
 		"specialty" : {
-			"creature" : "gcrzerk1"	
-		}	
+			"creature" : "gcrzerk1"
+		}
 	}
 }

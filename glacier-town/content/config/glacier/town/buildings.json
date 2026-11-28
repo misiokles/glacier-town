@@ -1,28 +1,20 @@
 {
-	"glacier" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"glacier" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -65,208 +53,202 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "tavern" ],
+
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : [ "castle" ],
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "船只",
-					"description" : "船员们正在等待起航。",
-
-					
+					"description" : "船员们正在等待起航。"
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "船坞",
 					"description" : "船坞允许你购买船只。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"requires" : [ "marketplace" ],					
-					
-				},				
-				"resourceSilo" :
-				{
+					"requires" : [
+						"marketplace"
+					]
+				},
+				"resourceSilo" : {
 					"description" : "物资仓库每天为你额外提供1水晶。",
 					"name" : "物资仓库",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "crystal": 1 },
-					"requires" : [ "marketplace" ],
-					
+					"produce" : {
+						"crystal" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩车。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "ballista",
-					
+					"warMachine" : "ballista"
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "寒冰神庙目前还没有作用。",
 					"name" : "寒冰神庙",
 					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : [ "resourceSilo" ],
-					
+					"requires" : [
+						"resourceSilo"
+					]
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "雪鸮栖巢使雪鸮和雪鸮王的周产量+6。",
 					"name" : "雪鸮栖巢",
-					"requires" : [ "allOf", ["fort"], ["dwellingLvl4"] ],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingLvl4"
+						]
+					],
 					"upgrades" : "dwellingLvl4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"horde1Upg" :
-				{
+				"horde1Upg" : {
 					"description" : "雪鸮栖巢使雪鸮和雪鸮王的周产量+6。",
 					"name" : "雪鸮栖巢",
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"upgrades" : "dwellingUpLvl4",
-					"mode" : "auto",
-					
+					"mode" : "auto"
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "寒冰小屋目前还没有作用。",
 					"name" : "寒冰小屋",
 					"cost" : {
 						"gems" : 5,
 						"gold" : 1000
 					},
-					"requires" : [ "mageGuild1" ],
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "寒冰之心使每周的生物产量提高50%，每天为你的王国额外提供5000个金币。",
 					"name" : "寒冰之心",
-					
+
 					"mode" : "grail",
-					"produce": { "gold": 5000 }
+					"produce" : {
+						"gold" : 5000
+					}
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "掠夺者营地允许你招募狂战士。",
 					"name" : "掠夺者营地",
 					"cost" : {
@@ -274,22 +256,22 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "猎手小屋允许你招募雪精灵射手。",
 					"name" : "猎手小屋",
 					"cost" : {
 						"gold" : 1500,
 						"ore" : 10
 					},
-					"requires" : [ "dwellingLvl1" ],
-					
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "风精灵居所允许你招募风精灵。",
 					"name" : "风精灵居所",
 					"cost" : {
@@ -299,11 +281,11 @@
 						"mercury" : 5,
 						"gems" : 5
 					},
-					"requires" : [ "dwellingLvl2" ],
-					
+					"requires" : [
+						"dwellingLvl2"
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "雪鸮巢穴允许你招募雪鸮。",
 					"name" : "雪鸮巢穴",
 					"cost" : {
@@ -314,12 +296,12 @@
 						"crystal" : 3,
 						"gems" : 3,
 						"sulfur" : 3
-						},
-					"requires" : [ "marketplace" ],
-					
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "雪猿洞穴允许你招募雪猿。",
 					"name" : "雪猿洞穴",
 					"cost" : {
@@ -328,11 +310,11 @@
 						"wood" : 5,
 						"mercury" : 5
 					},
-					"requires" : [ "dwellingLvl4" ],
-					
+					"requires" : [
+						"dwellingLvl4"
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "潮汐之门允许你招募潮汐之灵。",
 					"name" : "潮汐之门",
 					"cost" : {
@@ -342,11 +324,17 @@
 						"sulfur" : 5,
 						"gems" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "mageGuild1" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "寒冰祭坛允许你招募冰魔。",
 					"name" : "寒冰祭坛",
 					"cost" : {
@@ -358,11 +346,17 @@
 						"crystal" : 10,
 						"gems" : 10
 					},
-					"requires" : [ "allOf", [ "dwellingLvl3" ], [ "mageGuild1" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "高级掠夺者营地允许你招募掠夺者。",
 					"name" : "高级掠夺者营地",
 					"cost" : {
@@ -370,11 +364,10 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "高级猎手小屋允许你招募雪精灵猎手。",
 					"name" : "高级猎手小屋",
 					"cost" : {
@@ -382,11 +375,10 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "高级风精灵居所允许你招募风精灵女巫。",
 					"name" : "高级风精灵居所",
 					"cost" : {
@@ -394,12 +386,19 @@
 						"ore" : 10,
 						"wood" : 5
 					},
-					
-					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl2"] ],		
+
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl2"
+						]
+					],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "高级雪鸮巢穴允许你招募雪鸮王。",
 					"name" : "高级雪鸮巢穴",
 					"cost" : {
@@ -409,11 +408,10 @@
 						"gold" : 1500,
 						"crystal" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
+				"dwellingUpLvl5" : {
 					"description" : "高级雪猿洞穴允许你招募寒霜雪猿。",
 					"name" : "高级雪猿洞穴",
 					"cost" : {
@@ -422,12 +420,11 @@
 						"gold" : 2000,
 						"crystal" : 10
 					},
-					
+
 					//"requires" : [ "mageGuild1" ],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "高级潮汐之门允许你招募潮汐领主。",
 					"name" : "高级潮汐之门",
 					"cost" : {
@@ -439,11 +436,10 @@
 						"crystal" : 6,
 						"gems" : 6
 					},
-					
+
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "高级寒冰祭坛允许你招募冰魔领主。",
 					"name" : "高级寒冰祭坛",
 					"cost" : {
@@ -452,11 +448,10 @@
 						"wood" : 10,
 						"sulfur" : 30
 					},
-					
+
 					"upgrades" : "dwellingLvl7"
 				}
 			}
 		}
 	}
 }
-

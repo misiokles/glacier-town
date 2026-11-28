@@ -1,34 +1,27 @@
 {
-	"gcrweil" :
-	{
+	"gcrweil" : {
 		"class" : "gcricedemf",
-		"female" : true,		
-		"texts" :
-		{
+		"female" : true,
+		"texts" : {
 			"name" : "威尔",
 			"biography" : "多年在火地岛饱受恶魔折磨的经历，迫使威尔学习防御魔法，以更好地保护自己。从那之后，她逐渐成为该领域的专家，尤其是在偏转敌人的魔法攻击方面。",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "魔法增强：护体神盾",
 				"description" : "使用护体神盾魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"name" : "护体神盾"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "glacier/heroes/weil/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/weil/spec-large.png",
 			"large" : "glacier/heroes/weil/portrait-large.png",
 			"small" : "glacier/heroes/weil/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"shield"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -46,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"shield" : {
@@ -70,4 +62,3 @@
 		}
 	}
 }
-

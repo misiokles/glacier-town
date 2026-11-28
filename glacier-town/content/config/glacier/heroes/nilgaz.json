@@ -1,9 +1,7 @@
 {
-	"gcrnilgaz" :
-	{
+	"gcrnilgaz" : {
 		"class" : "gcramarok",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "尼尔加兹",
 			"biography" : "巴尔科拉的孪生兄弟尼尔加兹一直在努力跟上他的兄长，因为根据早出生两分钟这个简单的事实，巴尔科拉声称他是年长的。一天，当他们兄弟俩在冰川山峰上打猎时，他兄长的马踩进了一个积雪覆盖的洞，因此从马鞍上翻下来，头撞到了一棵树上。由于位置偏僻，尼尔加兹别无选择，只能独自想办法照顾他的兄长直至恢复健康。这导致他发现了自己在急救方面的天赋。",
 			"specialty" : {
@@ -12,17 +10,15 @@
 				"name" : "急救术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "glacier/heroes/nilgaz/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/nilgaz/spec-large.png",
 			"large" : "glacier/heroes/nilgaz/portrait-large.png",
 			"small" : "glacier/heroes/nilgaz/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -33,15 +29,14 @@
 				"max" : 10,
 				"min" : 5
 			},
-			{ 
+			{
 				"creature" : "firstAidTent",
-				"max" : 1, 
-				"min" : 1 
+				"max" : 1,
+				"min" : 1
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "scouting"
@@ -51,7 +46,7 @@
 				"skill" : "firstAid"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"firstAid" : {
@@ -66,4 +61,3 @@
 		}
 	}
 }
-

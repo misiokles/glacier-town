@@ -1,35 +1,33 @@
 {
-	"gcricedem2":
-	{
-		"name" :
-		{
+	"gcricedem2" : {
+		"name" : {
 			"plural" : "冰魔领主",
 			"singular" : "冰魔领主"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 8,
-			 "min" : 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
 		"faction" : "glacier",
 		"aiValue" : 6377,
 		"attack" : 26,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 3800,
 			"sulfur" : 1
 		},
-		"damage" :
-		{
-			 "max" : 50,
-			 "min" : 30
+		"damage" : {
+			"max" : 50,
+			"min" : 30
 		},
 		"defense" : 26,
 		"fightValue" : 4990,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "glacier/battle/icedem2.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "glacier/map/icedem2mini.def",
 			"iconSmall" : "glacier/iconsSmall/icedem2s.bmp",
 			"iconLarge" : "glacier/iconsBig/icedem2l.bmp",
@@ -38,8 +36,7 @@
 		"growth" : 1,
 		"hitPoints" : 240,
 		"level" : 7,
-		"sound" :
-		{
+		"sound" : {
 			"attack" : "glacier/icedematk.wav",
 			"defend" : "glacier/icedemhit.wav",
 			"killed" : "glacier/icedemdie.wav",
@@ -47,57 +44,104 @@
 			"wince" : "glacier/icedemhit.wav"
 		},
 		"speed" : 8,
-		"abilities" :
-		{
-			"king1" :
-			{
+		"abilities" : {
+			"king1" : {
 				"type" : "KING",
 				"val" : 0
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}

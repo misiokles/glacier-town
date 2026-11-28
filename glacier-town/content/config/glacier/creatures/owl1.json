@@ -1,34 +1,32 @@
 {
-	"gcrowl1":
-	{
-		"name" :
-		{
+	"gcrowl1" : {
+		"name" : {
 			"plural" : "雪鸮",
 			"singular" : "雪鸮"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 20,
-			 "min" : 10
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
 		},
 		"faction" : "glacier",
 		"aiValue" : 515,
 		"attack" : 9,
-        "cost" :
-		{
+		"cost" : {
 			"gold" : 300
 		},
-		"damage" :
-		{
-			 "max" : 10,
-			 "min" : 5
+		"damage" : {
+			"max" : 10,
+			"min" : 5
 		},
 		"defense" : 9,
 		"fightValue" : 496,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "glacier/battle/owl1.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "glacier/map/owl1mini.def",
 			"iconSmall" : "glacier/iconsSmall/owl1s.bmp",
 			"iconLarge" : "glacier/iconsBig/owl1l.bmp",
@@ -37,69 +35,114 @@
 		"growth" : 5,
 		"hitPoints" : 30,
 		"level" : 4,
-		"upgrades":
-		[
+		"upgrades" : [
 			"gcrowl2"
 		],
-		"sound" :
-		{
-			"attack": "GRIFATTK.wav",
-			"defend": "GRIFDFND.wav",
-			"killed": "GRIFKILL.wav",
-			"move": "GRIFMOVE.wav",
-			"wince": "GRIFWNCE.wav"
+		"sound" : {
+			"attack" : "GRIFATTK.wav",
+			"defend" : "GRIFDFND.wav",
+			"killed" : "GRIFKILL.wav",
+			"move" : "GRIFMOVE.wav",
+			"wince" : "GRIFWNCE.wav"
 		},
 		"speed" : 7,
-		"abilities" :
-		{
-			"canFly" : 
-			{
-			    "type" : "FLYING"
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}

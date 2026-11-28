@@ -1,32 +1,26 @@
 {
-	"gcrayothar" :
-	{
+	"gcrayothar" : {
 		"class" : "gcricedem",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "艾约萨",
-			"biography" : "低阶冰魔比他们外表看上去要聪明得多。艾约萨就是一个典型的例子，因为他是同类中第一个熟练掌握魔法的。", 
-			"specialty" :
-			{
+			"biography" : "低阶冰魔比他们外表看上去要聪明得多。艾约萨就是一个典型的例子，因为他是同类中第一个熟练掌握魔法的。",
+			"specialty" : {
 				"tooltip" : "技能加成：神秘术",
 				"description" : "在神秘术上每级得到5%的额外奖励。",
 				"name" : "神秘术"
 			}
-		},		
-		"images" :
-		{
+		},
+		"images" : {
 			"specialtySmall" : "glacier/heroes/ayothar/spec-small.png",
 			"specialtyLarge" : "glacier/heroes/ayothar/spec-large.png",
 			"large" : "glacier/heroes/ayothar/portrait-large.png",
 			"small" : "glacier/heroes/ayothar/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"bless"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "gcrzerk1",
 				"max" : 30,
@@ -44,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"
@@ -55,7 +48,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		"specialty" :  {
+		"specialty" : {
 			"bonuses" : {
 				"mysticism" : {
 					"targetSourceType" : "SECONDARY_SKILL",

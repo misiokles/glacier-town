@@ -2,43 +2,141 @@
 	"glacier" : {
 		"alignment" : "evil",
 		"boat" : "boatNecropolis",
-		"creatureBackground" : { "120px" : "glacier/creature-bg-120px", "130px" : "glacier/creature-bg-130px" },
+		"creatureBackground" : {
+			"120px" : "glacier/creature-bg-120px",
+			"130px" : "glacier/creature-bg-130px"
+		},
 		"name" : "冰川",
 		"nativeTerrain" : "swamp",
-		"town" :
-		{
-			"musicTheme" : ["music/glacier/theme"],
+		"town" : {
+			"musicTheme" : [
+				"music/glacier/theme"
+			],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
-			"townBackground": "glacier/town-screen/background",
-			"guildWindow": "glacier/town-screen/mage-guild",
-			"hallBackground": "glacier/thback/glacierui.bmp",
-			"hallSlots":
-			[
-				[ [ "villageHall", "townHall", "cityHall", "capitol" ], [ "fort", "citadel", "castle" ], [ "tavern" ], [ "blacksmith" ] ],
-				[ [ "marketplace", "resourceSilo" ], [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4" ], [ "special1" ], [ "shipyard" ] ],
-				[ [ "special2"], [ "horde1", "horde1Upg" ] ],
-				[ [ "dwellingLvl1", "dwellingUpLvl1" ], [ "dwellingLvl2", "dwellingUpLvl2" ], [ "dwellingLvl3", "dwellingUpLvl3"], [ "dwellingLvl4", "dwellingUpLvl4" ] ],
-				[ [ "dwellingLvl5", "dwellingUpLvl5" ], [ "dwellingLvl6", "dwellingUpLvl6" ], [ "dwellingLvl7", "dwellingUpLvl7" ],  ]
+			"townBackground" : "glacier/town-screen/background",
+			"guildWindow" : "glacier/town-screen/mage-guild",
+			"hallBackground" : "glacier/thback/glacierui.bmp",
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4"
+					],
+					[
+						"special1"
+					],
+					[
+						"shipyard"
+					]
+				],
+				[
+					[
+						"special2"
+					],
+					[
+						"horde1",
+						"horde1Upg"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					]
+				]
 			],
-			"creatures" :
-			[
-				[ "gcrzerk1", "gcrzerk2" ],
-				[ "gcrarcher1", "gcrarcher2" ],					
-				[ "gcrsylph1", "gcrsylph2" ],				
-				[ "gcrowl1", "gcrowl2" ],
-				[ "gcryeti1", "gcryeti2" ],
-				[ "gcrcelest1", "gcrcelest2"],
-				[ "gcricedem1", "gcricedem2" ]
+			"creatures" : [
+				[
+					"gcrzerk1",
+					"gcrzerk2"
+				],
+				[
+					"gcrarcher1",
+					"gcrarcher2"
+				],
+				[
+					"gcrsylph1",
+					"gcrsylph2"
+				],
+				[
+					"gcrowl1",
+					"gcrowl2"
+				],
+				[
+					"gcryeti1",
+					"gcryeti2"
+				],
+				[
+					"gcrcelest1",
+					"gcrcelest2"
+				],
+				[
+					"gcricedem1",
+					"gcricedem2"
+				]
 			],
-			"moatAbility":"glacierMoat",
-			"horde" : [ 2, 3 ],
+			"moatAbility" : "glacierMoat",
+			"horde" : [
+				2,
+				3
+			],
 			"mageGuild" : 5,
 			"primaryResource" : "crystal",
 			"buildingsIcons" : "glacier/town-hall.def",
-			"icons" :
-			{
+			"icons" : {
 				"village" : {
 					"normal" : {
 						"small" : "glacier/icons/hall-small.bmp",
@@ -63,60 +161,101 @@
 
 			"mapObject" : {
 				"filters" : {
-					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
 				},
 				"templates" : {
-					"capitol" : { "animation" : "glacier/adventure-map/town-capitol.def" },
-					"castle" : { "animation" : "glacier/adventure-map/town-castle.def" },
-					"citadel" : { "animation" : "glacier/adventure-map/town-citadel.def" },
-					"fort" : { "animation" : "glacier/adventure-map/town-citadel.def" },
-					"village" : { "animation" : "glacier/adventure-map/town-village.def" }
+					"capitol" : {
+						"animation" : "glacier/adventure-map/town-capitol.def"
+					},
+					"castle" : {
+						"animation" : "glacier/adventure-map/town-castle.def"
+					},
+					"citadel" : {
+						"animation" : "glacier/adventure-map/town-citadel.def"
+					},
+					"fort" : {
+						"animation" : "glacier/adventure-map/town-citadel.def"
+					},
+					"village" : {
+						"animation" : "glacier/adventure-map/town-village.def"
+					}
 				}
 			},
-			"names" :
-			[
-			"弗洛伦斯",
-			"瓦罗波利斯",
-			"伊奎比",
-			"奥罗塞特",
-			"奥夏斐尔",
-			"弗洛克",
-			"伊亚戈",
-			"德瑞萨",
-			"沃博萨",
-			"穆弗兰",			
-			"优尼",
-			"弗拉尔",
-			"斯利尼",
-			"佐伊吉纳斯",
-			"弗洛普林"
+			"names" : [
+				"弗洛伦斯",
+				"瓦罗波利斯",
+				"伊奎比",
+				"奥罗塞特",
+				"奥夏斐尔",
+				"弗洛克",
+				"伊亚戈",
+				"德瑞萨",
+				"沃博萨",
+				"穆弗兰",
+				"优尼",
+				"弗拉尔",
+				"斯利尼",
+				"佐伊吉纳斯",
+				"弗洛普林"
 			],
-			"tavern" :
-			{
-				"knight"       : 4,
-				"cleric"       : 4,
-				"ranger"       : 4,
-				"druid"        : 4,
-				"alchemist"    : 4,
-				"wizard"       : 4,
-				"demoniac"     : 4,
-				"heretic"      : 4,
-				"deathknight"  : 4,
-				"necromancer"  : 4,
-				"warlock"      : 4,
-				"overlord"     : 4,
-				"barbarian"    : 4,
-				"battlemage"   : 4,
-				"beastmaster"  : 4,
-				"witch"        : 4,
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 4,
+				"druid" : 4,
+				"alchemist" : 4,
+				"wizard" : 4,
+				"demoniac" : 4,
+				"heretic" : 4,
+				"deathknight" : 4,
+				"necromancer" : 4,
+				"warlock" : 4,
+				"overlord" : 4,
+				"barbarian" : 4,
+				"battlemage" : 4,
+				"beastmaster" : 4,
+				"witch" : 4,
 				"planeswalker" : 4,
 				"elementalist" : 4,
-				"gcramarok"    : 5,				
-				"gcramarokf"   : 5,
-				"gcricedem"    : 5,			
-				"gcricedemf"   : 5
+				"gcramarok" : 5,
+				"gcramarokf" : 5,
+				"gcricedem" : 5,
+				"gcricedemf" : 5
 			}
 		}
 	}
