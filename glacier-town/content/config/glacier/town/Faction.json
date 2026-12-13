@@ -7,7 +7,9 @@
 			"130px" : "glacier/creature-bg-130px"
 		},
 		"name" : "冰川",
-		"nativeTerrain" : [ "swamp" ],
+		"nativeTerrain" : [
+			"swamp"
+		],
 		"town" : {
 			"musicTheme" : [
 				"music/glacier/theme"

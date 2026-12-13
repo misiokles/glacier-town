@@ -1,5 +1,7 @@
 {
-	"compatibility" : { "min" : "1.8.0" },
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
 	"name" : "glacier",
 	"description" : "Glacier Town",
 	"author" : "",
@@ -12,7 +14,15 @@
 		"description" : "新城镇冰川。"
 	},
 	"changelog" : {
-		"0.87" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy spell specialties.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Corrected adventure map object masks.", "Corrected creature growth configuration."],
+		"0.87" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Updated legacy spell specialties.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration.",
+			"Corrected adventure map object masks.",
+			"Corrected creature growth configuration."
+		],
 		"0.86" : [
 			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
 			"Updated creature limiters to named creature and includeUpgrades fields."

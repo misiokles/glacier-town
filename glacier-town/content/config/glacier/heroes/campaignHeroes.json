@@ -8,10 +8,22 @@
 			},
 			"bonuses" : {
 				"gcrarcher12sharpshooter" : {
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.gcrarcher1", "includeUpgrades" : false } ]
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.gcrarcher1",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"gcrarcher22sharpshooter" : {
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.gcrarcher2", "includeUpgrades" : false } ]
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.gcrarcher2",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}
