@@ -33,6 +33,7 @@
 			"timeBetweenFidgets" : 1
 		},
 		"growth" : 5,
+		"horde" : 6,
 		"hitPoints" : 30,
 		"level" : 4,
 		"upgrades" : [

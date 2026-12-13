@@ -7,7 +7,7 @@
 			"130px" : "glacier/creature-bg-130px"
 		},
 		"name" : "冰川",
-		"nativeTerrain" : "swamp",
+		"nativeTerrain" : [ "swamp" ],
 		"town" : {
 			"musicTheme" : [
 				"music/glacier/theme"
@@ -130,8 +130,8 @@
 			],
 			"moatAbility" : "glacierMoat",
 			"horde" : [
-				2,
-				3
+				3,
+				-1
 			],
 			"mageGuild" : 5,
 			"primaryResource" : "crystal",

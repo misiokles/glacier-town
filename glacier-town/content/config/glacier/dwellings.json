@@ -14,7 +14,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -31,7 +31,7 @@
 						"animation" : "glacier/adventure-map/dwelling-3.def",
 						"mask" : [
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -49,7 +49,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -68,7 +68,7 @@
 							"VVVV",
 							"VVVV",
 							"VVBB",
-							"VBAB"
+							"VVAB"
 						]
 					}
 				}
@@ -87,7 +87,7 @@
 						"mask" : [
 							"VVV",
 							"VBB",
-							"BAB"
+							"VAB"
 						]
 					}
 				}

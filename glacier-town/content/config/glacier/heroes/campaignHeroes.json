@@ -8,10 +8,10 @@
 			},
 			"bonuses" : {
 				"gcrarcher12sharpshooter" : {
-					"subtype" : "creature.gcrarcher1"
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.gcrarcher1", "includeUpgrades" : false } ]
 				},
 				"gcrarcher22sharpshooter" : {
-					"subtype" : "creature.gcrarcher2"
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.gcrarcher2", "includeUpgrades" : false } ]
 				}
 			}
 		}

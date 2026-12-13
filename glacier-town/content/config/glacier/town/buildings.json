@@ -220,6 +220,7 @@
 					}
 				},
 				"horde1Upg" : {
+					"id" : 19,
 					"description" : "雪鸮栖巢使雪鸮和雪鸮王的周产量+6。",
 					"name" : "雪鸮栖巢",
 					"requires" : [
